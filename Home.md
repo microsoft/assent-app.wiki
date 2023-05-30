@@ -24,7 +24,11 @@
 
 ## Introduction
 
-Microsoft Assent (*a.k.a Approvals*) as a platform provides the “one stop shop” solution for approvers via a model that brings together disparate different approval requests in a consistent and ultra-modern model. Approvals delivers a unified approvals experience for any approval on multiple form factors - Website, Outlook Actionable email, Teams. It consolidates approvals across organization's line of business applications, building on modern technology and powered by Microsoft Azure. It serves as a showcase for solving modern IT scenarios using the latest technologies.
+Microsoft Assent (*a.k.a Approvals*) as a platform provides the “one stop shop” solution for approvers via a model that brings together disparate different approval requests in a consistent and ultra-modern model. Approvals delivers a unified approvals experience for any approval on multiple form factors - Website, Outlook Actionable email, Teams. It consolidates approvals across organization's line of business applications, building on modern technology and powered by Microsoft Azure. It serves as a showcase for solving modern IT scenarios using the latest technologies. Microsoft Assent is already used internally at Microsoft and has been one of the pioneers of an efficient enterprise product right from inception. The numbers below (as of January 2022) reflect the same:
+- 1.8M transactions/month with around 20k users
+- On an average 30 support tickets/month
+- Just a $1 on Azure Cost to perform ~250 approval actions ** _(calculated with internal Azure Pricing)_
+- 300k hours/year of time saving, thus leading to increased productivity ** _(in comparison to non-standard and disparate experiences of approving requests in existing LoB applications)_ 
 
 ## Form Factors Supported
 
